@@ -71,10 +71,33 @@
   unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
 }
 
+/* Stand-in shown while Lato is still loading: Arial / Helvetica scaled to Lato's width and height,
+   so the text does not look bigger and then shrink when Lato arrives (Verdana is ~18-29% wider). */
+@font-face {
+  font-family: 'Lato Fallback';
+  font-style: normal;
+  font-weight: 400;
+  src: local('Arial'), local('ArialMT'), local('Helvetica'), local('Liberation Sans');
+  size-adjust: 97.1%;
+  ascent-override: 101.6%;
+  descent-override: 21.9%;
+  line-gap-override: 0%;
+}
+@font-face {
+  font-family: 'Lato Fallback';
+  font-style: normal;
+  font-weight: 700;
+  src: local('Arial Bold'), local('Arial-BoldMT'), local('Helvetica Bold'), local('Helvetica-Bold'), local('Liberation Sans Bold');
+  size-adjust: 93.2%;
+  ascent-override: 105.9%;
+  descent-override: 22.9%;
+  line-gap-override: 0%;
+}
+
 /* ---------- Base ---------- */
 
 :root {
-  --page-width: 1040px;
+  --page-width: 1305px;
   --link: #1772d0;
   --link-hover: #f09228;
   --text: #222;
@@ -104,7 +127,7 @@ tr,
 p,
 a,
 li {
-  font-family: 'Lato', Verdana, Helvetica, sans-serif;
+  font-family: 'Lato', 'Lato Fallback', Verdana, Helvetica, sans-serif;
   font-size: 15px;
   line-height: 1.6;
 }
@@ -130,24 +153,24 @@ button:focus-visible {
 }
 
 strong {
-  font-family: 'Lato', Verdana, Helvetica, sans-serif;
+  font-family: 'Lato', 'Lato Fallback', Verdana, Helvetica, sans-serif;
   font-weight: 700;
 }
 
 /* Legacy custom tags from the original template (kept for compatibility) */
 heading {
-  font-family: 'Lato', Verdana, Helvetica, sans-serif;
+  font-family: 'Lato', 'Lato Fallback', Verdana, Helvetica, sans-serif;
   font-size: 22px;
 }
 
 papertitle {
-  font-family: 'Lato', Verdana, Helvetica, sans-serif;
+  font-family: 'Lato', 'Lato Fallback', Verdana, Helvetica, sans-serif;
   font-size: 16px;
   font-weight: 700;
 }
 
 name {
-  font-family: 'Lato', Verdana, Helvetica, sans-serif;
+  font-family: 'Lato', 'Lato Fallback', Verdana, Helvetica, sans-serif;
   font-size: 32px;
 }
 
@@ -254,7 +277,7 @@ name {
 .intro-photo img {
   display: block;
   width: 100%;
-  max-width: 320px;
+  max-width: 360px;
   height: auto;
   margin-left: auto;
   border-radius: 8px;
@@ -263,7 +286,7 @@ name {
 .name {
   margin: 0 0 14px;
   text-align: center;
-  font-family: 'Lato', Verdana, Helvetica, sans-serif;
+  font-family: 'Lato', 'Lato Fallback', Verdana, Helvetica, sans-serif;
   font-size: 34px;
   font-weight: 400;
   letter-spacing: .3px;
@@ -398,7 +421,7 @@ name {
   margin: 34px 0 12px;
   padding: 0 5px 6px;
   border-bottom: 1px solid var(--line);
-  font-family: 'Lato', Verdana, Helvetica, sans-serif;
+  font-family: 'Lato', 'Lato Fallback', Verdana, Helvetica, sans-serif;
   font-size: 22px;
   font-weight: 400;
 }
@@ -435,7 +458,7 @@ name {
 .view-toggle button {
   margin: 0;
   padding: 3px 12px;
-  font-family: 'Lato', Verdana, Helvetica, sans-serif;
+  font-family: 'Lato', 'Lato Fallback', Verdana, Helvetica, sans-serif;
   font-size: 13px;
   line-height: 18px;
   color: #555;
@@ -476,7 +499,7 @@ name {
 .topic-filter button {
   margin: 0;
   padding: 2px 10px;
-  font-family: 'Lato', Verdana, Helvetica, sans-serif;
+  font-family: 'Lato', 'Lato Fallback', Verdana, Helvetica, sans-serif;
   font-size: 13px;
   line-height: 18px;
   color: #555;
@@ -498,7 +521,7 @@ name {
   display: inline-block;
   margin: 0 0 0 4px;
   padding: 0 7px;
-  font-family: 'Lato', Verdana, Helvetica, sans-serif;
+  font-family: 'Lato', 'Lato Fallback', Verdana, Helvetica, sans-serif;
   font-size: 12px;
   line-height: 17px;
   color: var(--muted);
@@ -592,7 +615,7 @@ html[data-view] .news-list:not(.expanded) > li:nth-child(n+9) {
 .news-more {
   margin: 2px 0 0 5px;
   padding: 0;
-  font-family: 'Lato', Verdana, Helvetica, sans-serif;
+  font-family: 'Lato', 'Lato Fallback', Verdana, Helvetica, sans-serif;
   font-size: 14px;
   line-height: 1.6;
   color: var(--link);
@@ -765,7 +788,7 @@ html[data-view] .news-list:not(.expanded) > li:nth-child(n+9) {
   top: 7px;
   right: 7px;
   padding: 2px 9px;
-  font-family: 'Lato', Verdana, Helvetica, sans-serif;
+  font-family: 'Lato', 'Lato Fallback', Verdana, Helvetica, sans-serif;
   font-size: 12px;
   line-height: 18px;
   color: #555;
@@ -858,7 +881,7 @@ html[data-view] .news-list:not(.expanded) > li:nth-child(n+9) {
 
 .post-title {
   margin: 22px 0 4px;
-  font-family: 'Lato', Verdana, Helvetica, sans-serif;
+  font-family: 'Lato', 'Lato Fallback', Verdana, Helvetica, sans-serif;
   font-size: 28px;
   font-weight: 400;
   line-height: 1.3;
@@ -879,7 +902,7 @@ html[data-view] .news-list:not(.expanded) > li:nth-child(n+9) {
 
 .post-body h2 {
   margin: 30px 0 8px;
-  font-family: 'Lato', Verdana, Helvetica, sans-serif;
+  font-family: 'Lato', 'Lato Fallback', Verdana, Helvetica, sans-serif;
   font-size: 19px;
   font-weight: 700;
 }
