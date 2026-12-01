@@ -141,6 +141,27 @@
 
 <link rel="icon" href="./resources/icon.png">
   <title>SpatialScore</title>
+  <!-- Added for phones and link previews; screens wider than 840px look exactly as before -->
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Project page of SpatialScore: Towards Comprehensive Evaluation for Spatial Intelligence (CVPR 2026, Highlight): paper, code and results.">
+  <link rel="canonical" href="https://haoningwu3639.github.io/SpatialScore/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="SpatialScore: Towards Comprehensive Evaluation for Spatial Intelligence">
+  <meta property="og:description" content="CVPR 2026, Highlight · project page with paper, code and results.">
+  <meta property="og:url" content="https://haoningwu3639.github.io/SpatialScore/">
+  <meta property="og:image" content="https://haoningwu3639.github.io/SpatialScore/resources/teaser.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <style>
+    /* Phones and narrow windows: the fixed 800px layout shrinks to fit the screen */
+    @media (max-width: 840px) {
+      body { width: auto; max-width: 800px; padding: 0 12px; }
+      img { max-width: 100%; height: auto; }
+      /* the one-row tables (authors, affiliations, links) wrap onto several lines instead of overflowing */
+      table, tbody { display: block; width: auto !important; }
+      tr { display: flex; flex-wrap: wrap; justify-content: center; }
+      td { width: auto !important; padding: 2px 6px; }
+    }
+  </style>
 </head>
 
 <body data-new-gr-c-s-check-loaded="14.1093.0" data-gr-ext-installed="">
